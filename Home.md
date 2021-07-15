@@ -6,3 +6,5 @@ What you will be able to do:
 2. Interact with things
 3. Save your progress
 4. Date in-game characters
+
+Or, alternatively (at present), an ensemble of many [[mini-games|Mini Games]].
