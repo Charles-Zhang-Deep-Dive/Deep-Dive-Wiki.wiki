@@ -5,3 +5,5 @@ Mini-Games are functional tests with direct exposure to limited game systems tha
 # FPS 
 
 # Bar Scene
+
+[[/Images/Minigame_BarScene_Overview_Rev01.png|Bar Scene]]
